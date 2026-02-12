@@ -1,0 +1,301 @@
+Location,Chromium_ppm,pH,TDS_mgL,Fluoride_mgL,Cadmium_ppm,Age,Water_Intake_L_per_day,Exposure_Years,Occupation,CKD_Risk,Cancer_Risk
+Vellore,0.172,6.81,592,0.95,0.003,59,2,14,Tannery Worker,Low,Medium
+Ranipet,0.132,7.5,788,1.18,0.001,44,4,17,Shopkeeper,Low,High
+Vellore,0.043,7.93,387,1.74,0.001,56,4,1,Driver,High,Medium
+Ranipet,0.037,7.02,803,0.56,0.005,49,5,16,Student,High,High
+Vellore,0.054,6.97,861,1.17,0.004,50,2,15,Farmer,Low,Medium
+Ranipet,0.174,7.21,201,1.6,0.004,61,5,11,Shopkeeper,Low,Medium
+Vellore,0.132,6.55,350,0.79,0.007,66,2,13,Tannery Worker,Low,Medium
+Vellore,0.126,8.28,835,1.56,0.003,40,4,6,Shopkeeper,Low,Medium
+Vellore,0.184,6.69,541,0.75,0.009,53,5,24,Driver,High,Medium
+Ranipet,0.128,7.56,350,0.71,0.009,42,2,15,Farmer,Low,Medium
+Vellore,0.072,7.09,504,1.34,0.007,59,5,13,Driver,Low,High
+Vellore,0.013,6.69,1037,0.82,0.007,55,5,5,Farmer,Low,Medium
+Ranipet,0.081,7.78,780,1.73,0.008,45,2,16,Tannery Worker,Low,High
+Ranipet,0.13,6.53,819,1.4,0.009,69,3,23,Student,Low,Medium
+Vellore,0.098,7.78,787,0.9,0.009,39,5,21,Student,Low,Medium
+Vellore,0.113,7.86,674,1.72,0.004,55,5,22,Student,Low,Medium
+Ranipet,0.142,8.3,1135,1.61,0.007,40,1,15,Student,Low,Medium
+Vellore,0.07,7.56,220,1.32,0.004,46,5,5,Shopkeeper,High,High
+Vellore,0.115,7.86,652,1.2,0.003,25,5,15,Shopkeeper,Low,Medium
+Ranipet,0.016,7.02,1012,1.48,0.007,46,4,8,Shopkeeper,High,Medium
+Ranipet,0.058,8.28,262,1.51,0.009,60,3,25,Farmer,Low,Medium
+Vellore,0.043,6.85,888,1.72,0.009,63,3,6,Shopkeeper,Low,Medium
+Ranipet,0.153,8.07,494,1.27,0.002,44,4,13,Tannery Worker,Low,High
+Ranipet,0.156,6.91,862,0.72,0.005,25,2,22,Tannery Worker,Low,Medium
+Vellore,0.069,7.07,1131,1.7,0.004,32,2,19,Tannery Worker,High,Medium
+Ranipet,0.018,7.58,700,1.43,0.006,46,5,24,Student,Low,Medium
+Vellore,0.183,7.06,644,1.44,0.006,64,5,16,Tannery Worker,Low,Medium
+Vellore,0.122,7.87,738,1.04,0.005,24,4,21,Shopkeeper,Low,Medium
+Vellore,0.064,7.24,1094,0.83,0.009,46,5,15,Tannery Worker,Low,Medium
+Vellore,0.045,7.91,1162,0.58,0.005,44,1,11,Shopkeeper,Low,High
+Vellore,0.165,7.19,1167,0.86,0.009,30,5,18,Student,Low,Medium
+Ranipet,0.165,8.13,939,1.64,0.002,21,2,21,Shopkeeper,Low,Medium
+Vellore,0.116,6.96,834,1.36,0.007,54,2,25,Farmer,High,Medium
+Ranipet,0.091,7.44,1150,0.87,0.009,32,4,4,Tannery Worker,Low,Medium
+Vellore,0.091,8.09,752,0.65,0.003,48,4,15,Farmer,Low,Medium
+Ranipet,0.128,7.82,717,1.15,0.008,59,1,17,Farmer,Low,High
+Ranipet,0.023,7.37,1034,1.48,0.005,45,3,17,Tannery Worker,Low,Medium
+Ranipet,0.138,8.35,330,0.59,0.005,36,1,15,Farmer,Low,Medium
+Vellore,0.036,7.43,283,1.19,0.009,46,1,11,Driver,Low,Medium
+Ranipet,0.167,6.74,230,1.75,0.005,63,4,1,Student,Low,Medium
+Vellore,0.106,6.69,975,1.16,0.008,50,3,15,Student,Low,Medium
+Vellore,0.147,7.97,514,1.4,0.004,45,2,14,Driver,Low,Medium
+Ranipet,0.046,6.91,622,0.87,0.002,30,2,15,Student,High,Medium
+Vellore,0.186,6.93,223,0.89,0.002,61,1,17,Farmer,High,Medium
+Vellore,0.088,6.9,742,1.1,0.002,68,3,11,Student,Low,Medium
+Vellore,0.126,7.37,828,0.75,0.007,40,3,6,Tannery Worker,Low,Medium
+Vellore,0.119,7.36,1115,1.35,0.004,56,4,25,Tannery Worker,Low,Medium
+Vellore,0.019,6.99,401,1.63,0.008,70,4,11,Shopkeeper,High,High
+Vellore,0.079,7.08,579,1.73,0.009,19,2,10,Tannery Worker,High,High
+Ranipet,0.042,7.1,641,0.78,0.006,68,4,3,Shopkeeper,High,High
+Vellore,0.017,6.54,642,0.73,0.002,32,4,16,Shopkeeper,High,High
+Vellore,0.105,6.5,1137,1.07,0.009,62,3,5,Student,Low,Medium
+Vellore,0.112,8.42,976,1.46,0.005,57,2,10,Student,Low,Medium
+Vellore,0.072,7.25,241,0.7,0.002,47,3,24,Shopkeeper,Low,Medium
+Ranipet,0.198,7.29,528,0.94,0.004,44,5,11,Shopkeeper,Low,Medium
+Vellore,0.182,7.94,801,1.35,0.001,65,1,10,Driver,Low,Medium
+Vellore,0.028,6.54,1010,0.86,0.008,65,4,17,Farmer,High,High
+Vellore,0.197,6.5,595,1.52,0.002,65,2,10,Tannery Worker,High,High
+Ranipet,0.021,6.52,1018,1.42,0.007,20,4,1,Student,Low,High
+Vellore,0.029,8.26,475,0.84,0.002,45,1,15,Shopkeeper,High,Medium
+Vellore,0.03,7.63,792,0.91,0.009,29,5,7,Student,Low,Medium
+Vellore,0.09,6.65,646,0.5,0.006,65,2,22,Driver,Low,Medium
+Vellore,0.156,7.09,531,1.37,0.001,35,3,4,Driver,Low,Medium
+Vellore,0.028,6.57,914,1.25,0.008,20,3,17,Tannery Worker,High,Medium
+Ranipet,0.163,7.66,850,1.18,0.009,40,4,9,Farmer,Low,Medium
+Vellore,0.122,6.91,1146,1.17,0.003,36,2,14,Farmer,High,High
+Ranipet,0.112,8.39,308,1.74,0.006,54,3,5,Farmer,Low,Medium
+Ranipet,0.141,6.79,562,1.67,0.005,35,2,16,Student,High,High
+Ranipet,0.021,8.39,1059,0.81,0.005,55,5,22,Tannery Worker,Low,Medium
+Vellore,0.171,7.12,785,0.88,0.008,31,1,4,Shopkeeper,Low,High
+Vellore,0.121,7.12,380,1.04,0.006,56,5,15,Student,Low,Medium
+Ranipet,0.144,7.25,313,1.52,0.007,41,1,14,Student,High,High
+Ranipet,0.069,7.58,1083,1.06,0.005,51,1,9,Tannery Worker,High,High
+Ranipet,0.083,7.32,1184,1.43,0.009,51,4,6,Shopkeeper,Low,High
+Vellore,0.17,6.69,1194,1.33,0.007,25,1,7,Farmer,High,Medium
+Ranipet,0.092,6.72,822,1.11,0.005,26,5,24,Farmer,High,High
+Ranipet,0.131,8.26,1008,0.85,0.007,46,2,1,Tannery Worker,Low,Medium
+Ranipet,0.143,8.2,688,0.97,0.008,60,2,18,Driver,Low,Medium
+Vellore,0.038,7.09,652,0.95,0.003,55,4,17,Student,High,High
+Vellore,0.127,7.04,395,0.66,0.007,26,5,18,Farmer,Low,Medium
+Vellore,0.078,6.77,968,0.66,0.004,41,2,11,Driver,High,Medium
+Ranipet,0.098,7.02,990,0.75,0.004,24,1,10,Student,Low,Medium
+Ranipet,0.173,6.58,918,1.16,0.005,70,2,11,Driver,Low,Medium
+Vellore,0.151,8.39,437,0.63,0.009,44,1,20,Farmer,High,Medium
+Vellore,0.141,7.69,379,0.58,0.007,53,4,15,Driver,Low,Medium
+Vellore,0.085,6.76,684,0.56,0.01,70,1,18,Tannery Worker,Low,Medium
+Vellore,0.163,6.74,752,1.79,0.006,48,3,18,Student,High,High
+Ranipet,0.041,6.93,558,1.73,0.006,33,4,10,Shopkeeper,Low,Medium
+Vellore,0.194,8.21,1149,1.11,0.002,25,4,18,Farmer,Low,Medium
+Vellore,0.168,6.84,439,0.56,0.009,67,1,11,Tannery Worker,Low,Medium
+Ranipet,0.093,7.84,1043,0.51,0.004,57,2,3,Student,Low,Medium
+Ranipet,0.018,6.6,546,1.19,0.008,35,5,4,Farmer,Low,High
+Ranipet,0.161,8.0,328,0.73,0.001,58,1,7,Farmer,Low,Medium
+Ranipet,0.03,7.71,971,1.53,0.008,52,5,21,Tannery Worker,Low,Medium
+Vellore,0.05,8.33,482,1.58,0.008,59,3,15,Student,High,Medium
+Ranipet,0.195,7.09,1083,0.86,0.009,40,5,11,Shopkeeper,Low,Medium
+Ranipet,0.125,6.88,356,0.64,0.004,41,4,7,Student,Low,Medium
+Ranipet,0.03,7.39,569,1.79,0.006,29,3,16,Tannery Worker,Low,High
+Vellore,0.19,7.88,1119,1.22,0.004,32,4,4,Driver,Low,Medium
+Vellore,0.111,7.73,1196,1.21,0.004,46,4,17,Farmer,Low,High
+Ranipet,0.084,6.66,850,1.69,0.006,21,5,12,Student,High,High
+Vellore,0.172,7.88,1184,1.33,0.004,26,3,7,Tannery Worker,Low,Medium
+Vellore,0.072,7.45,780,0.64,0.006,48,1,18,Student,High,High
+Vellore,0.125,6.72,1189,1.02,0.006,69,5,22,Shopkeeper,Low,Medium
+Ranipet,0.087,7.93,1027,1.42,0.006,43,1,23,Driver,Low,Medium
+Ranipet,0.155,7.73,576,1.06,0.006,38,4,6,Shopkeeper,Low,Medium
+Vellore,0.191,7.15,672,0.54,0.002,31,5,9,Shopkeeper,Low,High
+Ranipet,0.05,7.93,915,1.39,0.001,26,1,2,Student,Low,Medium
+Vellore,0.169,7.61,634,0.86,0.009,41,3,18,Farmer,High,High
+Vellore,0.158,7.44,283,1.22,0.009,66,2,3,Tannery Worker,High,Medium
+Vellore,0.104,8.3,690,0.85,0.009,21,3,17,Driver,High,High
+Ranipet,0.149,7.37,807,0.77,0.006,59,5,8,Student,Low,Medium
+Vellore,0.046,6.64,1039,1.26,0.009,70,1,9,Driver,Low,Medium
+Vellore,0.186,7.31,738,0.93,0.002,55,2,2,Student,Low,High
+Vellore,0.154,6.7,814,1.75,0.008,51,5,3,Tannery Worker,Low,Medium
+Vellore,0.168,8.27,348,0.93,0.006,68,1,6,Farmer,Low,Medium
+Ranipet,0.073,8.06,269,1.54,0.001,51,3,8,Student,Low,Medium
+Ranipet,0.188,7.65,731,0.96,0.002,32,2,21,Shopkeeper,Low,Medium
+Ranipet,0.023,7.57,886,1.47,0.003,56,4,15,Student,Low,Medium
+Ranipet,0.097,6.84,997,1.46,0.009,53,2,16,Driver,High,High
+Ranipet,0.079,6.92,289,1.38,0.008,31,3,16,Driver,Low,Medium
+Ranipet,0.126,6.89,1188,1.27,0.003,57,1,21,Student,Low,Medium
+Ranipet,0.199,7.56,739,1.02,0.001,48,4,22,Student,Low,Medium
+Vellore,0.194,7.51,945,0.79,0.003,44,1,12,Driver,Low,Medium
+Vellore,0.099,7.82,979,0.96,0.009,54,5,2,Farmer,Low,High
+Vellore,0.089,8.24,744,1.38,0.008,42,4,18,Driver,Low,Medium
+Vellore,0.057,6.59,564,1.61,0.005,31,1,20,Farmer,Low,Medium
+Vellore,0.014,7.8,408,0.54,0.006,40,3,1,Shopkeeper,Low,Medium
+Vellore,0.022,8.43,651,1.01,0.003,35,3,7,Driver,Low,Medium
+Vellore,0.114,8.35,988,1.63,0.004,46,2,9,Student,High,High
+Ranipet,0.139,7.11,324,1.4,0.004,47,3,1,Shopkeeper,Low,Medium
+Vellore,0.021,7.66,475,1.46,0.002,18,2,22,Farmer,Low,High
+Ranipet,0.088,6.99,453,0.79,0.006,59,3,9,Shopkeeper,Low,High
+Vellore,0.057,7.86,440,0.88,0.01,59,2,16,Shopkeeper,High,High
+Vellore,0.142,7.38,681,1.28,0.003,37,5,22,Driver,Low,High
+Ranipet,0.118,7.56,1146,1.25,0.006,32,4,21,Driver,Low,Medium
+Vellore,0.084,7.08,317,0.65,0.009,33,5,22,Farmer,High,Medium
+Vellore,0.039,7.87,263,0.57,0.008,57,2,6,Farmer,Low,Medium
+Vellore,0.174,8.2,946,1.43,0.002,35,5,9,Tannery Worker,High,High
+Vellore,0.052,7.68,699,1.0,0.004,27,2,6,Driver,High,High
+Vellore,0.07,7.57,639,0.61,0.003,66,1,1,Student,Low,Medium
+Vellore,0.083,7.04,450,1.7,0.003,61,3,10,Tannery Worker,Low,Medium
+Vellore,0.051,6.91,244,0.75,0.01,65,4,9,Shopkeeper,High,High
+Ranipet,0.028,7.32,510,1.07,0.006,63,2,4,Farmer,Low,Medium
+Ranipet,0.12,7.52,841,0.85,0.009,57,2,15,Farmer,Low,Medium
+Ranipet,0.114,6.77,836,1.15,0.004,58,2,23,Shopkeeper,Low,Medium
+Vellore,0.175,6.6,811,0.63,0.003,58,2,22,Shopkeeper,Low,Medium
+Ranipet,0.146,7.19,567,1.29,0.002,30,1,15,Student,Low,Medium
+Vellore,0.145,7.09,521,1.45,0.007,57,4,3,Tannery Worker,High,High
+Vellore,0.01,6.66,569,1.03,0.01,61,3,7,Student,Low,Medium
+Vellore,0.05,6.57,995,1.7,0.008,28,1,20,Student,Low,Medium
+Ranipet,0.027,8.33,671,0.82,0.005,30,3,24,Driver,High,Medium
+Ranipet,0.091,7.3,882,1.15,0.004,45,2,25,Tannery Worker,Low,Medium
+Vellore,0.044,7.89,1060,1.49,0.004,25,1,2,Tannery Worker,Low,High
+Ranipet,0.064,6.73,214,1.05,0.002,32,5,3,Farmer,Low,High
+Ranipet,0.113,7.87,910,0.58,0.005,52,5,18,Driver,High,High
+Vellore,0.137,6.59,814,0.97,0.004,18,5,14,Shopkeeper,Low,Medium
+Vellore,0.123,6.56,416,0.53,0.01,59,4,1,Tannery Worker,Low,Medium
+Ranipet,0.095,8.32,1149,1.19,0.003,57,3,21,Student,Low,Medium
+Ranipet,0.114,7.74,1044,1.73,0.006,42,4,10,Student,Low,Medium
+Vellore,0.043,7.09,690,1.08,0.007,66,2,13,Driver,Low,Medium
+Ranipet,0.188,8.48,685,0.63,0.002,42,5,14,Shopkeeper,Low,High
+Vellore,0.085,7.05,838,0.78,0.009,20,3,23,Tannery Worker,High,High
+Vellore,0.018,7.7,1200,1.1,0.007,52,3,24,Tannery Worker,High,Medium
+Vellore,0.064,7.05,951,1.33,0.004,39,5,24,Student,Low,Medium
+Ranipet,0.15,7.04,926,1.07,0.004,25,1,22,Tannery Worker,Low,High
+Vellore,0.166,7.87,281,1.31,0.005,58,3,17,Driver,Low,Medium
+Ranipet,0.073,6.84,207,0.52,0.001,63,4,12,Driver,Low,Medium
+Vellore,0.142,7.53,653,1.18,0.004,28,3,12,Farmer,Low,Medium
+Vellore,0.142,8.24,989,1.77,0.001,64,1,4,Farmer,High,Medium
+Ranipet,0.026,6.69,615,1.27,0.009,41,5,8,Shopkeeper,Low,Medium
+Vellore,0.024,6.84,861,1.75,0.006,40,3,13,Driver,High,High
+Ranipet,0.062,8.32,456,0.73,0.01,20,3,7,Tannery Worker,Low,Medium
+Ranipet,0.104,8.38,981,1.0,0.006,50,1,14,Shopkeeper,Low,Medium
+Ranipet,0.036,8.37,714,0.66,0.008,64,4,1,Student,Low,Medium
+Vellore,0.131,7.08,519,1.63,0.001,62,4,23,Driver,Low,Medium
+Vellore,0.134,8.44,555,1.51,0.006,58,1,3,Driver,Low,Medium
+Vellore,0.127,7.28,649,0.56,0.006,63,1,2,Tannery Worker,High,Medium
+Ranipet,0.159,7.27,1091,1.14,0.008,26,4,3,Student,High,High
+Ranipet,0.065,8.1,215,0.92,0.008,35,5,3,Student,High,Medium
+Ranipet,0.132,7.49,678,1.02,0.003,25,3,1,Farmer,High,Medium
+Ranipet,0.11,8.08,837,1.24,0.003,21,2,14,Farmer,Low,Medium
+Ranipet,0.133,6.58,448,0.94,0.001,63,5,17,Tannery Worker,Low,High
+Vellore,0.025,7.25,477,0.87,0.006,58,1,8,Farmer,High,Medium
+Vellore,0.195,7.87,1037,1.58,0.003,57,3,13,Tannery Worker,Low,High
+Vellore,0.097,8.44,791,1.37,0.003,69,4,20,Shopkeeper,Low,Medium
+Ranipet,0.109,8.08,1163,0.7,0.007,18,3,4,Driver,High,High
+Ranipet,0.161,7.86,979,0.66,0.006,24,1,17,Student,Low,Medium
+Ranipet,0.119,7.15,427,1.44,0.007,64,1,5,Tannery Worker,Low,Medium
+Ranipet,0.033,6.67,467,0.92,0.004,56,2,9,Student,Low,Medium
+Ranipet,0.13,7.96,401,0.59,0.003,64,5,9,Driver,High,Medium
+Ranipet,0.046,6.84,1136,0.65,0.002,62,2,7,Tannery Worker,High,Medium
+Vellore,0.082,7.43,1091,1.57,0.005,43,3,9,Driver,High,Medium
+Ranipet,0.111,6.59,542,0.92,0.007,20,5,25,Shopkeeper,Low,Medium
+Ranipet,0.133,6.92,823,1.13,0.007,36,3,18,Driver,Low,Medium
+Ranipet,0.059,7.82,332,0.94,0.007,43,1,22,Student,High,High
+Vellore,0.071,7.66,1083,1.17,0.009,70,2,14,Farmer,Low,Medium
+Ranipet,0.189,6.88,819,1.25,0.005,48,4,18,Student,High,High
+Vellore,0.101,6.75,337,1.2,0.007,32,2,1,Driver,High,Medium
+Ranipet,0.185,6.98,252,1.26,0.007,41,2,15,Shopkeeper,Low,Medium
+Ranipet,0.011,7.2,1114,1.23,0.005,55,5,15,Farmer,High,High
+Vellore,0.151,6.97,808,1.8,0.009,24,3,22,Driver,High,Medium
+Ranipet,0.058,7.32,404,1.06,0.009,58,5,25,Shopkeeper,Low,Medium
+Ranipet,0.121,6.84,366,0.61,0.009,24,4,2,Driver,High,High
+Ranipet,0.199,8.02,687,1.61,0.001,21,3,4,Shopkeeper,Low,High
+Ranipet,0.066,6.95,986,1.41,0.002,20,5,12,Driver,High,High
+Vellore,0.112,7.8,272,1.01,0.005,37,4,4,Driver,Low,Medium
+Ranipet,0.05,8.42,275,1.31,0.006,25,4,13,Student,Low,Medium
+Ranipet,0.186,7.79,752,0.93,0.007,43,1,15,Shopkeeper,High,High
+Vellore,0.096,7.21,867,1.5,0.008,60,1,10,Farmer,High,High
+Ranipet,0.143,7.46,718,1.79,0.009,53,3,7,Tannery Worker,High,Medium
+Vellore,0.146,6.79,391,0.95,0.006,47,1,9,Farmer,Low,High
+Ranipet,0.099,8.04,798,1.38,0.006,69,4,12,Driver,Low,High
+Vellore,0.058,7.64,982,1.79,0.006,62,4,11,Farmer,High,High
+Vellore,0.184,7.05,389,0.7,0.01,29,3,8,Student,Low,Medium
+Ranipet,0.159,8.38,737,1.66,0.01,40,1,7,Student,Low,High
+Ranipet,0.079,6.75,275,0.82,0.005,52,4,5,Tannery Worker,Low,Medium
+Vellore,0.1,7.1,220,0.84,0.002,69,1,17,Driver,Low,Medium
+Ranipet,0.093,6.51,890,0.69,0.003,47,2,21,Tannery Worker,Low,Medium
+Ranipet,0.02,6.91,504,1.49,0.007,26,1,20,Driver,High,High
+Ranipet,0.127,6.87,980,1.19,0.009,68,4,1,Student,Low,Medium
+Ranipet,0.14,7.6,482,1.11,0.008,70,5,20,Tannery Worker,Low,Medium
+Ranipet,0.046,6.81,454,1.76,0.006,50,1,21,Driver,High,High
+Ranipet,0.1,7.96,806,1.12,0.007,35,5,13,Student,High,High
+Vellore,0.162,8.18,405,0.5,0.009,47,4,16,Student,High,Medium
+Ranipet,0.038,7.77,1163,1.35,0.009,28,4,11,Tannery Worker,Low,Medium
+Ranipet,0.084,7.68,764,1.74,0.001,41,3,1,Student,Low,Medium
+Vellore,0.156,7.55,883,1.67,0.007,45,2,25,Driver,High,Medium
+Vellore,0.194,6.97,325,1.15,0.002,33,5,12,Tannery Worker,Low,High
+Vellore,0.134,7.95,612,0.5,0.001,26,4,7,Student,High,High
+Vellore,0.029,6.79,430,0.95,0.003,47,5,7,Student,High,Medium
+Vellore,0.161,8.36,820,0.9,0.007,64,3,22,Driver,Low,Medium
+Vellore,0.024,7.89,233,1.33,0.005,53,4,22,Student,Low,Medium
+Ranipet,0.091,8.44,1157,0.61,0.008,68,4,11,Driver,Low,Medium
+Ranipet,0.117,8.39,872,1.19,0.01,61,2,3,Driver,Low,Medium
+Vellore,0.042,6.87,915,1.66,0.002,69,3,17,Tannery Worker,High,High
+Vellore,0.188,7.57,531,0.76,0.007,55,5,2,Tannery Worker,Low,Medium
+Vellore,0.036,7.3,915,0.61,0.004,21,1,10,Shopkeeper,Low,Medium
+Vellore,0.024,7.49,1167,0.5,0.001,52,2,10,Tannery Worker,High,High
+Vellore,0.096,7.6,1137,1.1,0.003,62,1,22,Shopkeeper,Low,High
+Vellore,0.119,7.15,267,1.58,0.004,50,1,12,Student,High,High
+Vellore,0.117,8.39,396,1.04,0.009,40,5,25,Farmer,Low,Medium
+Ranipet,0.048,7.76,549,1.77,0.006,60,2,17,Driver,Low,High
+Vellore,0.081,7.63,1108,1.13,0.007,29,2,24,Student,Low,High
+Vellore,0.149,7.5,1182,1.21,0.002,21,3,25,Shopkeeper,Low,Medium
+Ranipet,0.18,7.07,312,1.2,0.004,42,3,18,Tannery Worker,Low,Medium
+Vellore,0.069,7.02,637,0.87,0.005,58,3,18,Farmer,High,High
+Ranipet,0.126,7.27,755,1.65,0.007,48,5,10,Farmer,Low,Medium
+Vellore,0.047,7.46,533,1.59,0.002,37,4,3,Student,Low,Medium
+Vellore,0.099,7.07,763,0.64,0.005,21,5,22,Tannery Worker,Low,Medium
+Ranipet,0.133,6.55,645,1.46,0.006,20,4,18,Farmer,Low,Medium
+Vellore,0.014,8.5,1115,1.58,0.004,31,5,3,Driver,Low,Medium
+Vellore,0.04,7.58,696,1.77,0.003,18,1,20,Shopkeeper,Low,Medium
+Vellore,0.098,8.46,1061,1.25,0.009,62,1,6,Farmer,High,High
+Vellore,0.193,8.39,626,1.59,0.008,61,1,20,Shopkeeper,Low,High
+Ranipet,0.056,7.77,879,1.29,0.008,44,5,23,Farmer,High,High
+Ranipet,0.078,6.87,792,1.57,0.009,63,3,12,Shopkeeper,Low,Medium
+Ranipet,0.089,8.26,730,0.86,0.003,40,3,9,Tannery Worker,High,Medium
+Ranipet,0.188,6.79,822,0.9,0.006,60,2,20,Student,Low,Medium
+Ranipet,0.164,7.19,992,1.5,0.005,60,2,21,Driver,Low,Medium
+Ranipet,0.191,7.95,486,1.73,0.002,18,3,18,Tannery Worker,High,High
+Ranipet,0.032,8.02,659,0.59,0.007,48,1,9,Shopkeeper,Low,Medium
+Ranipet,0.199,8.0,1082,1.19,0.007,46,3,11,Farmer,High,High
+Ranipet,0.028,6.86,534,0.51,0.003,36,5,6,Driver,Low,Medium
+Vellore,0.024,6.59,431,1.59,0.002,31,2,16,Farmer,Low,Medium
+Ranipet,0.167,7.6,306,1.65,0.003,69,4,13,Student,High,High
+Vellore,0.161,7.6,1008,1.48,0.005,41,4,3,Student,Low,Medium
+Ranipet,0.034,6.57,568,1.0,0.007,52,5,13,Farmer,Low,High
+Vellore,0.099,7.64,767,0.76,0.002,59,5,1,Shopkeeper,Low,Medium
+Ranipet,0.076,6.81,801,1.8,0.002,29,4,5,Tannery Worker,Low,Medium
+Vellore,0.164,7.67,735,0.67,0.009,62,1,18,Driver,Low,Medium
+Vellore,0.162,7.13,1034,1.74,0.008,27,1,12,Tannery Worker,Low,Medium
+Vellore,0.113,8.41,491,1.72,0.003,19,4,6,Driver,High,High
+Ranipet,0.143,7.89,674,0.6,0.007,26,5,20,Farmer,High,High
+Ranipet,0.178,7.32,1031,1.53,0.01,61,2,14,Tannery Worker,High,High
+Ranipet,0.129,8.1,653,1.37,0.008,40,5,12,Driver,High,High
+Ranipet,0.191,7.32,315,1.79,0.006,69,4,8,Tannery Worker,High,High
+Vellore,0.178,8.21,449,1.46,0.009,69,3,20,Shopkeeper,Low,Medium
+Ranipet,0.167,7.43,556,1.74,0.004,33,1,7,Farmer,Low,Medium
+Vellore,0.187,6.8,378,1.49,0.002,62,4,16,Farmer,Low,Medium
+Ranipet,0.122,6.63,408,0.52,0.005,29,4,22,Student,Low,Medium
+Ranipet,0.093,7.05,440,1.72,0.006,60,4,4,Driver,High,Medium
+Vellore,0.028,7.25,314,1.71,0.005,29,2,3,Tannery Worker,High,High
+Vellore,0.146,7.97,317,1.35,0.009,23,5,19,Shopkeeper,Low,Medium
+Ranipet,0.049,6.95,468,1.2,0.005,50,2,6,Shopkeeper,Low,Medium
+Vellore,0.164,7.58,438,1.4,0.006,55,2,15,Student,High,Medium
+Ranipet,0.161,8.25,637,0.56,0.006,57,1,6,Farmer,Low,Medium
+Ranipet,0.167,7.48,902,1.43,0.007,26,2,1,Driver,Low,Medium
+Vellore,0.169,8.03,717,0.72,0.003,59,3,9,Farmer,Low,Medium
+Vellore,0.101,8.44,556,0.52,0.008,54,2,21,Tannery Worker,High,Medium
+Vellore,0.076,7.72,474,1.28,0.009,30,2,8,Driver,Low,Medium
+Ranipet,0.195,7.79,390,0.93,0.004,36,1,8,Student,Low,Medium
+Ranipet,0.076,7.86,768,0.85,0.004,24,5,20,Student,Low,Medium
+Vellore,0.133,6.72,1090,1.0,0.008,54,4,22,Farmer,Low,Medium
+Ranipet,0.036,7.89,426,0.85,0.006,27,3,7,Shopkeeper,Low,High
+Vellore,0.159,8.45,1086,1.67,0.007,66,4,20,Farmer,High,Medium
+Ranipet,0.092,8.16,925,1.12,0.007,45,2,3,Farmer,Low,Medium
+Ranipet,0.106,7.97,525,1.78,0.008,48,3,1,Tannery Worker,Low,Medium
+Vellore,0.034,7.89,910,0.83,0.006,47,4,19,Student,Low,Medium
+Vellore,0.027,6.68,259,1.41,0.003,33,3,12,Student,High,High
